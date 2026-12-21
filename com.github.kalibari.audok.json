@@ -2,7 +2,7 @@
     "id": "com.github.kalibari.audok",
     "runtime": "org.gnome.Platform",
     "sdk": "org.gnome.Sdk",
-    "runtime-version": "49",
+    "runtime-version": "51",
     "command": "audok",
     "finish-args": [
         "--device=dri",
@@ -60,8 +60,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.08.19/yt-dlp.tar.gz",
-                    "sha512": "a61c308d8cb34e37030a95d6bf9924d43f349674e73bc3ff16306a8a89cc4d154da18c146a1675c32bbdb35a3dd12dde337b2f8e461786b2067f69dd7d600bb0",
+                    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz",
+                    "sha512": "ba8d55c7d29bc74c077d6a28c74184814719a9526751001772e6a6d576999ef5b66ec1a4c2fffc7dd3a5bf3f5ae52c6eba339df856e83d57b5728b16a9da6197",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/yt-dlp/yt-dlp/tags",
@@ -78,6 +78,9 @@
                 "PREFIX=/app",
                 "APPDIR=/app/audok"
             ],
+            "post-install": [
+                "install -Dm644 com.github.kalibari.audok.appdata.xml -t /app/share/metainfo/"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -88,9 +91,6 @@
                     "type": "file",
                     "path": "com.github.kalibari.audok.appdata.xml"
                 }
-            ],
-            "post-install": [
-                "install -Dm644 com.github.kalibari.audok.appdata.xml /app/share/appdata/com.github.kalibari.audok.appdata.xml"
             ]
         }
     ]
