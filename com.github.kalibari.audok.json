@@ -60,8 +60,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz",
-                    "sha512": "ba8d55c7d29bc74c077d6a28c74184814719a9526751001772e6a6d576999ef5b66ec1a4c2fffc7dd3a5bf3f5ae52c6eba339df856e83d57b5728b16a9da6197",
+                    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz",
+                    "sha512": "a26fabbb5e8bb17e72cf28936a27d70d898f29c4379a221ba4ae3c3b4934ca297faf7ba5ec3307d60e2ff12ed735a5894feeb4526f504ef586906ce204ba1a9d",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/yt-dlp/yt-dlp/tags",
