@@ -2,7 +2,7 @@
     "id": "com.github.kalibari.audok",
     "runtime": "org.gnome.Platform",
     "sdk": "org.gnome.Sdk",
-    "runtime-version": "49",
+    "runtime-version": "51",
     "command": "audok",
     "finish-args": [
         "--device=dri",
@@ -78,6 +78,9 @@
                 "PREFIX=/app",
                 "APPDIR=/app/audok"
             ],
+            "post-install": [
+                "install -Dm644 com.github.kalibari.audok.appdata.xml -t /app/share/metainfo/"
+            ],
             "sources": [
                 {
                     "type": "archive",
@@ -88,9 +91,6 @@
                     "type": "file",
                     "path": "com.github.kalibari.audok.appdata.xml"
                 }
-            ],
-            "post-install": [
-                "install -Dm644 com.github.kalibari.audok.appdata.xml /app/share/appdata/com.github.kalibari.audok.appdata.xml"
             ]
         }
     ]
